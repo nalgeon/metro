@@ -9064,6 +9064,18 @@
                             "hex_color": "CD0505",
                             "name": "Pervaya"
                         }
+                    },
+                    {
+                        "id": "64.973",
+                        "name": "Kalkaman",
+                        "lat": 43.1235,
+                        "lng": 76.485,
+                        "order": 11,
+                        "line": {
+                            "id": "64",
+                            "hex_color": "CD0505",
+                            "name": "Pervaya"
+                        }
                     }
                 ]
             }

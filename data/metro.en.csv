@@ -721,3 +721,4 @@ city_id,city_name,line_id,line_name,line_hex_color,station_id,station_name,lat,l
 160,Almaty,64,Pervaya,CD0505,64.511,Moscow,43.23,76.867,8
 160,Almaty,64,Pervaya,CD0505,64.819,Sary-Arka,43.22,76.851111,9
 160,Almaty,64,Pervaya,CD0505,64.820,"Bauyrzhan Momyshuly",43.216389,76.838056,10
+160,Almaty,64,Pervaya,CD0505,64.973,Kalkaman,43.1235,76.485,11
