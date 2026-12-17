@@ -5530,30 +5530,30 @@
             {
                 "id": "171",
                 "hex_color": "646464",
-                "name": "Rublyovo-Arkhangelskaya line",
+                "name": " Rublyovo-Arkhangelskaya",
                 "stations": [
                     {
                         "id": "171.968",
-                        "name": "Boulevard General Karbyshev",
+                        "name": "Bulvar Generala Karbysheva",
                         "lat": 55.780704,
                         "lng": 37.469844,
                         "order": 0,
                         "line": {
                             "id": "171",
                             "hex_color": "646464",
-                            "name": "Rublyovo-Arkhangelskaya line"
+                            "name": " Rublyovo-Arkhangelskaya"
                         }
                     },
                     {
                         "id": "171.970",
-                        "name": "People's Militia",
+                        "name": "Narodnoye Opolcheniye",
                         "lat": 55.775444,
                         "lng": 37.484165,
                         "order": 1,
                         "line": {
                             "id": "171",
                             "hex_color": "646464",
-                            "name": "Rublyovo-Arkhangelskaya line"
+                            "name": " Rublyovo-Arkhangelskaya"
                         }
                     },
                     {
@@ -5565,7 +5565,7 @@
                         "line": {
                             "id": "171",
                             "hex_color": "646464",
-                            "name": "Rublyovo-Arkhangelskaya line"
+                            "name": " Rublyovo-Arkhangelskaya"
                         }
                     },
                     {
@@ -5577,19 +5577,19 @@
                         "line": {
                             "id": "171",
                             "hex_color": "646464",
-                            "name": "Rublyovo-Arkhangelskaya line"
+                            "name": " Rublyovo-Arkhangelskaya"
                         }
                     },
                     {
                         "id": "171.972",
-                        "name": "Business Center",
+                        "name": "Delovoy Tsentr",
                         "lat": 55.747222,
                         "lng": 37.532222,
                         "order": 4,
                         "line": {
                             "id": "171",
                             "hex_color": "646464",
-                            "name": "Rublyovo-Arkhangelskaya line"
+                            "name": " Rublyovo-Arkhangelskaya"
                         }
                     }
                 ]
